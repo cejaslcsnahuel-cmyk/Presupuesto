@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Generador de Presupuestos</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Generador de Presupuestos</h1>
+
+  <div class="formulario">
+    <label>Nombre y Apellido del Cliente: </label>
+    <input type="text" id="cliente" placeholder="Ej: Juan Pérez"><br><br>
+
+    <div id="productos">
+      <div class="producto">
+        <select class="productoSelect">
+          <option value="">Seleccione producto</option>
+          <option value="Notebook">Notebook</option>
+          <option value="Servidor">Servidor</option>
+          <option value="Router">Router</option>
+          <option value="Switch">Switch</option>
+          <option value="Impresora">Impresora</option>
+        </select>
+        <input type="number" placeholder="Cantidad" class="cantidad" min="1">
+        <input type="number" placeholder="Precio Unitario" class="precio" min="0">
+      </div>
+    </div>
+
+    <button id="agregar">+ Agregar Producto</button>
+    <div class="botones">
+      <button id="calcular">Calcular Presupuesto</button>
+      <button onclick="window.print()">Imprimir / Exportar PDF</button>
+    </div>
+  </div>
+
+  <div class="resultado" id="resultado"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
